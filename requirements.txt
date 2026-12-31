@@ -1,0 +1,34 @@
+streamlit
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Frontend
+
+requests
+
+# AI Agent
+langgraph
+langchain
+langchain-groq
+
+# Data Processing
+pandas
+numpy
+duckdb
+
+# Visualization
+plotly
+openpyxl
+# Validation and Configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# Machine Learning
+scikit-learn
+
+# Testing
+pytest
+httpx
